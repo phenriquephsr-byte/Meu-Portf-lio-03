@@ -1,0 +1,351 @@
+/* ================= FUNDO ANIMADO ================= */
+
+#particulas{
+
+    position: fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-1;
+
+}
+
+/* Fundo */
+
+body{
+
+    background:#1b1b1b;
+
+}
+
+/* Faz o conteúdo ficar acima do canvas */
+
+header,
+section{
+
+    position:relative;
+    z-index:1;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1b1b1b;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header{
+    background: linear-gradient(90deg, #2b2b2b, #5e35b1);
+    text-align: center;
+    padding: 40px;
+}
+
+header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 18px;
+    color: #d6d6d6;
+}
+
+section{
+    background-color: #2a2a2a;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,.4);
+}
+
+h2{
+    color: #9c6bff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #5e35b1;
+    padding-bottom: 8px;
+}
+
+h3{
+    color: #c8a8ff;
+    margin-top: 20px;
+}
+
+
+ul{
+    padding-left: 20px;
+}
+
+li{
+    margin: 10px 0;
+}
+
+
+a{
+    color: #b388ff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+a:hover{
+    color: white;
+    text-decoration: underline;
+}
+
+
+hr{
+    display: none;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #bdbdbd;
+}
+/* ================= HEADER ================= */
+
+header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    padding:60px;
+    flex-wrap:wrap;
+}
+
+.foto img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #8b5cf6;
+    box-shadow:0 0 30px rgba(139,92,246,.5);
+}
+
+.texto{
+    max-width:600px;
+}
+
+.texto h3{
+    color:#b794f4;
+    font-size:28px;
+}
+
+.texto h1{
+    font-size:60px;
+    margin:10px 0;
+}
+
+.texto h2{
+    color:#9c6bff;
+    border:none;
+    margin-bottom:20px;
+}
+
+.texto p{
+    font-size:20px;
+    color:#d1d5db;
+}
+
+/* Ícones */
+
+.redes{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+.redes a{
+    width:60px;
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#2f2f2f;
+    border-radius:50%;
+    color:white;
+    font-size:28px;
+    transition:.3s;
+}
+
+.redes a:hover{
+    background:#8b5cf6;
+    transform:scale(1.15);
+}
+/* BOTÃO DO TEMA */
+
+#tema{
+    position: fixed;
+    top:20px;
+    right:20px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#8b5cf6;
+    color:white;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    transition:.3s;
+}
+
+#tema:hover{
+    transform:scale(1.1);
+}
+
+/* MODO CLARO */
+
+body.light{
+    background:#f5f5f5;
+    color:#111;
+}
+
+body.light section{
+    background:white;
+}
+
+body.light header{
+    background:linear-gradient(90deg,#d9d9d9,#c7b3ff);
+}
+
+body.light a{
+    color:#6d28d9;
+}
+
+body.light .redes a{
+    background:#ddd;
+    color:#333;
+}
+
+body.light .redes a:hover{
+    background:#8b5cf6;
+    color:white;
+}
+/* ================= ANIMAÇÕES ================= */
+
+section{
+
+    opacity: 0;
+    transform: translateY(80px);
+    transition: all 1s ease;
+
+}
+
+section.mostrar{
+
+    opacity: 1;
+    transform: translateY(0);
+
+}
+
+/* Foto */
+
+.foto img{
+
+    transition: .5s;
+
+}
+
+.foto img:hover{
+
+    transform: scale(1.08);
+
+}
+
+/* Ícones */
+
+.redes a{
+
+    transition: .3s;
+
+}
+
+.redes a:hover{
+
+    transform: translateY(-8px) scale(1.1);
+
+}
+
+/* Títulos */
+
+h2{
+
+    transition: .3s;
+
+}
+
+h2:hover{
+
+    color:#b388ff;
+
+}
+header{
+
+    animation: aparecer 1.5s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+.redes a{
+
+    width:60px;
+    height:60px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#2e2e2e;
+
+    font-size:28px;
+
+    transition:.4s;
+
+}
+
+.redes a:hover{
+
+    background:#8b5cf6;
+
+    box-shadow:0 0 20px #8b5cf6;
+
+    transform:translateY(-10px) rotate(10deg);
+
+}
